@@ -1,5 +1,5 @@
-# Ex02 Time Table
-## Date:
+# Ex04 Time Table
+## Date: 01-12-2026
 
 ## AIM
 To write a html webpage page to display your slot timetable.
